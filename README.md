@@ -47,6 +47,8 @@
 
 # Ecole Indirecte :
 
+[Configurer la connexion au serveur du Léger](CONNEXION.md)
+
 **Ecole Indirecte** est une application mobile destinée aux étudiants. Elle permet de moduler l'interface à la convenance de l'utilisateur et de discuter en direct avec d'autres étudiants !
 
 Ce projet est réalisé dans le cadre de notre formation en **BTS SIO option SLAM** (Solutions Logicielles et Applications Métiers), lors de notre seconde année.
